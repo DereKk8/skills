@@ -2,3 +2,9 @@
 synced/
 __pycache__/
 .skill-lock.json
+
+# Machine-installed skills owned by other tools (Omarchy system links, Infisical installer)
+skills/omarchy
+skills/omarchy-app
+skills/diagnose-crash
+skills/infisical-agent-vault/

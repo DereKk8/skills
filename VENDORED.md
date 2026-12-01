@@ -23,7 +23,7 @@ Re-sync: `scripts/update-pstack.sh <40-character-SHA-or-main>`. It replaces each
 
 ## no-mistakes
 
-Tag: v1.84.0
+Tag: v1.106.1
 Upstream: https://github.com/kunchenguid/no-mistakes (path `skills/`)
 
 - `no-mistakes`
